@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <div class="form-container">
+      <form class="form">
+        <h1>Mood Matcher</h1>
+        <div>
+          <label for="mood">Select Your Mood:</label>
+          <select id="mood" name="mood" required aria-label="Select Mood">
+            <option value="">--Choose One--</option>
+            <option value="happy">Happy</option>
+            <option value="sad">Sad</option>
+            <option value="calm">Calm</option>
+          </select>
+        </div>
+        <div>
+          <label for="note">Why do you feel this way?:</label>
+          <textarea
+            id="note"
+            name="note"
+            placeholder="I feel this way because..."
+          ></textarea>
+        </div>
+        <button type="submit" aria-label="Submit mood decision">Submit</button>
+        <button type="button" id="resetBtn">Reset</button>
+      </form>
+    </div>
+
+    <section class="result">
+      <h2 id="message"></h2>
+      <p id="user-note"></p>
+      <img id="mood-image" src="" alt="" />
+    </section>
+    <script src="js/script.js"></script>
+  </body>
+</html>

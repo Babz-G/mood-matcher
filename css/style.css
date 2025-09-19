@@ -1,0 +1,93 @@
+@import url("https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&display=swap");
+
+html {
+  box-sizing: border-box;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: inherit;
+}
+
+:root {
+  --white: #ffffff;
+  --teal: #518c89;
+  --drkTeal: #365b59;
+  --gray: #f9f9f9;
+  --black: #000000;
+  --font: "Oswald";
+}
+body {
+  font-family: var(--font);
+  font-size: 18px;
+  background-color: #f9f9f9;
+  color: #222;
+  line-height: 1.6;
+  padding: 2em;
+}
+
+h1 {
+  text-align: center;
+  color: var(--black);
+}
+
+/* label {
+  font-weight: bold;
+  display: block;
+  font-family: "Oswald";
+} */
+form {
+  max-width: 500px;
+  margin: 2em auto;
+  background: var(--white);
+  padding: 1.5em;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+label {
+  display: block;
+  margin-top: 1em;
+  font-weight: bold;
+}
+
+select,
+textarea,
+button {
+  display: block;
+  width: 100%;
+  padding: 0.6em;
+  font-size: 1em;
+  margin-top: 0.5em;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  font-family: var(--font);
+}
+
+button {
+  background-color: var(--teal);
+  color: white;
+  margin-top: 1.5em;
+  cursor: pointer;
+  font-family: var(--font);
+}
+
+button:hover,
+button:focus {
+  background-color: var(--drkTeal);
+  outline: 2px solid #000;
+  outline-offset: 2px;
+}
+
+.result {
+  text-align: center;
+}
+#mood-image {
+  width: 100px;
+  margin-top: 2rem;
+  align-items: center;
+  text-align: center;
+  display: block;
+  margin: auto;
+}
